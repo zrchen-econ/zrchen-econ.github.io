@@ -1,0 +1,6 @@
+exclude:
+  - index_classic.html
+  - index_redesign.html
+  - mipnerf
+  - mipnerf360
+  - zipnerf
